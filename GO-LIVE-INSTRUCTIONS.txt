@@ -1,0 +1,60 @@
+AIM INTELLIGENCE ALL-IN-ONE LIVE DEMO
+
+CONTENTS
+- Public AIM website at /
+- Interactive AIM Intelligence demo at /app/
+- Executive Command
+- Locations
+- Work Orders
+- Assets
+- Vendors
+- PM Compliance
+- Predictive Intelligence
+- Cost Intelligence
+- Estimate Review
+- Rate Intelligence
+- Vendor Rate Matrix
+- Capital Planning
+- Executive Reports
+- Demo Admin
+
+IMPORTANT
+This is a polished sales/demo application, not a production database.
+Demo Admin entries are saved using browser localStorage on the device/browser where you enter them.
+All Cost Intelligence market-rate figures are illustrative placeholders until formally sourced and validated.
+
+LOCAL PREVIEW
+1. Extract ZIP.
+2. Open extracted folder in VS Code.
+3. Open index.html.
+4. Click Go Live.
+5. On website click Launch Live Demo.
+6. In the app use Demo Admin to configure the prospect.
+
+SAFE RECOMMENDATION FOR NEXT WEEK
+Deploy this as a NEW Vercel project first, separate from your existing public website.
+That prevents accidentally breaking aimfsllc.com before the meeting.
+Use the Vercel-provided URL for your client preview, or later connect demo.aimfsllc.com.
+
+GITHUB DEPLOY FLOW
+1. Create new GitHub repository: aim-intelligence-live-demo
+2. Upload ALL files/folders from this extracted project to the root of that repo.
+3. In Vercel, Add New > Project.
+4. Import aim-intelligence-live-demo.
+5. Framework Preset: Other.
+6. Root Directory: ./
+7. Build command: leave blank.
+8. Output directory: leave blank.
+9. Deploy.
+10. Website: https://YOUR-PROJECT.vercel.app/
+11. Software: https://YOUR-PROJECT.vercel.app/app/
+
+MEETING PREP
+- Open /app/
+- Demo Admin
+- Enter hotel group name
+- Add 3-5 sample locations
+- Add vendor names
+- Add one work order
+- Add one estimate
+- Return to Executive Command

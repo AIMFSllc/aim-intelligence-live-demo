@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIM Intelligence™ Enterprise Demo</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="shell">
+<aside class="rail">
+  <div class="brand">AIM<span>Intelligence™</span><small id="railClient">Demo Hotel Group</small></div>
+  <nav>
+    <button class="nav active" data-page="command">◈ Executive Command</button>
+    <button class="nav" data-page="locations">⌂ Locations</button>
+    <button class="nav" data-page="workorders">▣ Work Orders</button>
+    <button class="nav" data-page="assets">◎ Assets</button>
+    <button class="nav" data-page="vendors">★ Vendors</button>
+    <button class="nav" data-page="pm">✓ PM Compliance</button>
+    <button class="nav" data-page="predictive">◌ Predictive</button>
+    <button class="nav cost" data-page="cost">◆ Cost Intelligence</button>
+    <button class="nav" data-page="capital">$ Capital Planning</button>
+    <button class="nav" data-page="reports">▤ Executive Reports</button>
+    <button class="nav admin" data-page="admin">⚙ Demo Admin</button>
+  </nav>
+  <div class="railBottom">
+    <div class="connected"><i></i> Demo engine online<br><span>Browser-saved client data</span></div>
+    <a href="../index.html">← AIM Website</a>
+  </div>
+</aside>
+
+<section class="work">
+<header>
+  <div><small>AIM INTELLIGENCE™ ENTERPRISE</small><h1 id="pageTitle">Executive Command</h1></div>
+  <div class="headerRight"><span id="clientPill" class="clientPill">Demo Hotel Group</span><span class="demo">LIVE DEMO</span></div>
+</header>
+<main>
+
+<section class="page active" id="command">
+  <div class="welcome">
+    <div><small id="portfolioLabel">HOTEL PORTFOLIO</small><h2 id="clientTitle">Demo Hotel Group</h2><p>One-screen visibility. Click once for the reason. Click again to act.</p></div>
+    <button class="goldBtn jump" data-jump="admin">Configure Client Demo →</button>
+  </div>
+  <div class="strip" id="commandStrip"></div>
+  <div class="commandGrid">
+    <article class="panel executive">
+      <small>AIM EXECUTIVE INTELLIGENCE</small><h3>What needs attention today?</h3>
+      <div id="insights"></div>
+    </article>
+    <article class="panel costTile jump" data-jump="cost">
+      <div class="panelHead"><div><small>AIM COST INTELLIGENCE™</small><h3>Estimate Risk & Market Position</h3></div><span class="scoreCircle" id="costScore">82</span></div>
+      <div class="costMini" id="costMini"></div>
+      <div class="riskRow"><span>Labor</span><i style="--w:44%"></i><b>Moderate</b></div>
+      <div class="riskRow"><span>Refrigerant</span><i style="--w:82%"></i><b>High</b></div>
+      <div class="riskRow"><span>Service Fees</span><i style="--w:72%"></i><b>High</b></div>
+      <div class="riskRow"><span>Parts</span><i style="--w:39%"></i><b>Normal</b></div>
+      <div class="openLink">Open Cost Intelligence →</div>
+    </article>
+  </div>
+  <div class="bottomGrid">
+    <article class="panel"><div class="panelHead"><div><small>HIGHEST RISK ASSETS</small><h3>Priority Queue</h3></div><button class="textBtn jump" data-jump="assets">View Assets →</button></div><table id="riskAssets"></table></article>
+    <article class="panel"><div class="panelHead"><div><small>WORK ORDER CONTROL</small><h3>Open Work</h3></div><button class="textBtn jump" data-jump="workorders">View Work Orders →</button></div><div id="woSummary"></div></article>
+  </div>
+</section>
+
+<section class="page" id="locations">
+  <div class="sectionHead"><div><small>LOCATIONS</small><h2>Portfolio locations.</h2></div><button class="goldBtn" id="addLocation">＋ Add Location</button></div>
+  <div id="locationCards" class="cards"></div>
+</section>
+
+<section class="page" id="workorders">
+  <div class="sectionHead"><div><small>WORK ORDER INTELLIGENCE</small><h2>Control open work from one view.</h2></div><button class="goldBtn" id="addWO">＋ Add Work Order</button></div>
+  <div class="metricRow" id="woMetrics"></div>
+  <div class="panel"><table id="woTable"></table></div>
+</section>
+
+<section class="page" id="assets">
+  <div class="sectionHead"><div><small>ASSET INTELLIGENCE</small><h2>Assets requiring attention.</h2></div><button class="goldBtn" id="addAsset">＋ Add Asset</button></div>
+  <div class="metricRow" id="assetMetrics"></div>
+  <div class="panel"><table id="assetTable"></table></div>
+</section>
+
+<section class="page" id="vendors">
+  <div class="sectionHead"><div><small>VENDOR INTELLIGENCE</small><h2>Cost + service performance.</h2></div><button class="goldBtn" id="addVendor">＋ Add Vendor</button></div>
+  <div id="vendorCards" class="cards vendorCards"></div>
+</section>
+
+<section class="page" id="pm">
+  <div class="sectionHead"><div><small>PREVENTIVE MAINTENANCE</small><h2>PM execution that connects to asset performance.</h2></div></div>
+  <div class="metricRow"><article><small>PM COMPLIANCE</small><strong id="pmCompliance">96.8%</strong><span>Portfolio completion</span></article><article><small>PAST DUE</small><strong>11</strong><span>Requires scheduling</span></article><article><small>QUALITY AUDITS</small><strong>94%</strong><span>Verified completion</span></article><article><small>REPEAT FAILURES</small><strong>7</strong><span>Within 30 days of PM</span></article></div>
+  <div class="panel"><div class="panelHead"><div><small>PM INTELLIGENCE</small><h3>Program Health</h3></div></div>
+  <div class="pmBars"><div><span>HVAC</span><i style="--w:98%"></i><b>98%</b></div><div><span>Refrigeration</span><i style="--w:95%"></i><b>95%</b></div><div><span>Kitchen / F&B</span><i style="--w:93%"></i><b>93%</b></div><div><span>Life Safety</span><i style="--w:100%"></i><b>100%</b></div></div></div>
+</section>
+
+<section class="page" id="predictive">
+  <div class="sectionHead"><div><small>PREDICTIVE INTELLIGENCE</small><h2>What is most likely to fail next?</h2></div></div>
+  <div class="metricRow"><article><small>PREDICTED FAILURES</small><strong id="predictedCount">6</strong><span>90-day outlook</span></article><article><small>AVOIDABLE EXPOSURE</small><strong>$38.4K</strong><span>Illustrative model</span></article><article><small>CRITICAL ASSETS</small><strong id="criticalCount">2</strong><span>Immediate review</span></article><article><small>AI CONFIDENCE</small><strong>91%</strong><span>Demo model</span></article></div>
+  <div class="panel"><div id="predictiveList"></div></div>
+</section>
+
+<section class="page" id="cost">
+  <div class="sectionHead"><div><small>AIM COST INTELLIGENCE™</small><h2>Know what an estimate should cost before you approve it.</h2><p>Market benchmark + vendor pricing + client history + service performance.</p></div><button class="goldBtn" id="addEstimate">＋ Add Estimate</button></div>
+  <div class="tabs"><button class="tab active" data-costtab="review">Estimate Review</button><button class="tab" data-costtab="rates">Rate Intelligence</button><button class="tab" data-costtab="matrix">Vendor Rate Matrix</button></div>
+  <div class="costtab active" id="review"><div class="estimateLayout"><div id="estimateList"></div><div class="panel" id="estimateDetail"></div></div></div>
+  <div class="costtab" id="rates"><div id="rateTabs" class="subtabs"></div><div class="panel"><table id="rateTable"></table></div></div>
+  <div class="costtab" id="matrix"><div class="panel"><table id="vendorMatrix"></table></div></div>
+</section>
+
+<section class="page" id="capital">
+  <div class="sectionHead"><div><small>CAPITAL INTELLIGENCE</small><h2>Repair, replace, and capital exposure.</h2></div><button class="goldBtn" id="addCapital">＋ Add Capital Item</button></div>
+  <div class="metricRow"><article><small>24-MO EXPOSURE</small><strong id="capExposure">$1.18M</strong><span>Illustrative</span></article><article><small>CRITICAL REQUESTS</small><strong>2</strong><span>Priority review</span></article><article><small>REPAIR VS REPLACE</small><strong>14</strong><span>Decisions pending</span></article><article><small>PLANNED 2027</small><strong>$322K</strong><span>Demo forecast</span></article></div>
+  <div class="panel"><table id="capitalTable"></table></div>
+</section>
+
+<section class="page" id="reports">
+  <div class="sectionHead"><div><small>EXECUTIVE REPORTING</small><h2>One-click leadership reports.</h2></div></div>
+  <div class="cards reportCards">
+    <article><small>EXECUTIVE PORTFOLIO</small><strong>Monthly Executive Review</strong><p>Health, risk, spend, vendors, estimates, capital.</p><button class="outlineBtn reportBtn">Generate Preview</button></article>
+    <article><small>VENDOR PERFORMANCE</small><strong>QBR Scorecard</strong><p>SLA, FTF, response, spend, repeat calls, cost score.</p><button class="outlineBtn reportBtn">Generate Preview</button></article>
+    <article><small>CAPITAL</small><strong>Asset Replacement Plan</strong><p>Lifecycle, spend, risk, budget, priority and timing.</p><button class="outlineBtn reportBtn">Generate Preview</button></article>
+    <article><small>COST INTELLIGENCE</small><strong>Estimate Savings Report</strong><p>Flagged estimates, benchmark variance and negotiation opportunities.</p><button class="outlineBtn reportBtn">Generate Preview</button></article>
+  </div>
+</section>
+
+<section class="page" id="admin">
+  <div class="sectionHead"><div><small>DEMO ADMIN</small><h2>Configure the client before your meeting.</h2><p>Everything here saves locally in this browser. No code editing required.</p></div><button class="dangerBtn" id="resetDemo">Reset Demo</button></div>
+  <div class="adminGrid">
+    <article class="panel"><h3>Client / Portfolio</h3>
+      <label>Client Name<input id="clientName"></label>
+      <label>Portfolio Label<input id="portfolioName"></label>
+      <div class="two"><label>Locations<input id="clientLocations" type="number"></label><label>Assets<input id="clientAssets" type="number"></label></div>
+      <div class="two"><label>Portfolio Health %<input id="clientHealth" type="number" step=".1"></label><label>Active Alerts<input id="clientAlerts" type="number"></label></div>
+      <div class="two"><label>Emergency Spend<input id="clientSpend" type="number"></label><label>Capital Exposure<input id="clientCapital" type="number"></label></div>
+      <button class="goldBtn" id="saveClient">Save Client Setup</button>
+    </article>
+    <article class="panel"><h3>Meeting Mode</h3>
+      <p class="help">Use a real prospect name if appropriate, then add 3–5 locations, their vendor names, one sample work order and one estimate. Start the presentation at Executive Command, then drill into Cost Intelligence.</p>
+      <div class="notice"><b>Important:</b> Cost benchmarks in this prototype are illustrative placeholders. Present the feature and workflow, not the numbers as verified national market data.</div>
+      <button class="outlineBtn jump" data-jump="command">Return to Command</button>
+    </article>
+  </div>
+</section>
+
+</main>
+</section>
+</div>
+
+<div class="modalBack" id="modalBack"></div>
+<div class="modal" id="modal"><button class="close" id="closeModal">×</button><div id="modalBody"></div></div>
+<div id="toast"></div>
+
+<script src="default-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
